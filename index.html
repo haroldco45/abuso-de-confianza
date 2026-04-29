@@ -3,139 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Protocolo Legal: Caso Abuso de Confianza y Precios - Vibras Positivas HM</title>
+    <title>Protocolo de Integridad Corporativa - VIBRAS POSITIVAS HM</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
         :root {
-            --primary: #2c3e50;
-            --accent: #e74c3c;
-            --bg: #f4f7f6;
-            --text: #333;
+            --primary: #1b5e20; /* Verde oscuro institucional */
+            --secondary: #2e7d32;
+            --accent: #d32f2f; /* Rojo para alertas/perjuicios */
+            --light-bg: #f8fbf8;
+            --white: #ffffff;
+            --shadow: 0 4px 20px rgba(0,0,0,0.08);
         }
+
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            background-color: var(--bg);
-            color: var(--text);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--light-bg);
+            color: #333;
             margin: 0;
-            padding: 20px;
+            padding: 0;
         }
-        .container {
-            max-width: 900px;
-            margin: auto;
-            background: #fff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
+
         header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 40px 20px;
             text-align: center;
-            border-bottom: 2px solid var(--primary);
-            margin-bottom: 30px;
-            padding-bottom: 10px;
+            border-bottom: 5px solid #ffca28; /* Detalle decorativo */
         }
-        h1 { color: var(--primary); margin-bottom: 5px; }
-        h2 { color: var(--accent); border-left: 4px solid var(--accent); padding-left: 10px; margin-top: 30px; }
-        .law-section {
-            background: #f9f9f9;
-            padding: 15px;
-            border-radius: 5px;
-            margin-bottom: 15px;
+
+        .brand-logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
         }
-        .highlight { font-weight: bold; color: var(--primary); }
+
+        .container {
+            max-width: 1000px;
+            margin: -30px auto 50px;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 5px solid;
+        }
+
+        .card.benefit {
+            background-color: #e8f5e9;
+            border-color: #4caf50;
+        }
+
+        .card.perjudice {
+            background-color: #ffebee;
+            border-color: var(--accent);
+        }
+
+        .card h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 0;
+        }
+
+        .legal-box {
+            background: #f1f8e9;
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            margin-top: 30px;
+        }
+
         table {
             width: 100%;
             border-collapse: collapse;
-            margin: 20px 0;
+            margin-top: 20px;
         }
-        table, th, td {
-            border: 1px solid #ddd;
-        }
+
         th, td {
-            padding: 12px;
+            padding: 15px;
             text-align: left;
+            border-bottom: 1px solid #ddd;
         }
-        th { background-color: var(--primary); color: white; }
+
+        th {
+            background-color: var(--primary);
+            color: white;
+        }
+
         footer {
-            margin-top: 40px;
             text-align: center;
-            font-size: 0.9em;
-            color: #777;
-            border-top: 1px solid #ddd;
-            padding-top: 20px;
+            padding: 30px;
+            font-size: 0.85rem;
+            color: #666;
+            background: #eee;
         }
-        .logo-placeholder {
-            font-weight: bold;
-            letter-spacing: 2px;
-            color: var(--primary);
+
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
         }
     </style>
 </head>
 <body>
 
+<header>
+    <div class="brand-logo">VIBRAS POSITIVAS HM</div>
+    <h1>Gestión Jurídica y Control Interno</h1>
+    <p>Protocolo ante Abuso de Confianza y Manipulación de Precios</p>
+</header>
+
 <div class="container">
-    <header>
-        <div class="logo-placeholder">VIBRAS POSITIVAS HM</div>
-        <h1>Protocolo de Gestión Jurídica</h1>
-        <p>Caso: Alteración de Precios y Abuso de Confianza</p>
-    </header>
+    <div class="intro">
+        <span class="badge">Referencia: Casuística Laboral 2026</span>
+        <p>Análisis de las implicaciones legales y operativas tras la detección de fraude administrativo por colusión interna.</p>
+    </div>
 
-    <section>
-        <h2>1. Marco Legal (Código Sustantivo del Trabajo)</h2>
-        <div class="law-section">
-            <p><span class="highlight">Artículo 62, Numeral 6:</span> Faculta la terminación del contrato por cualquier violación grave de las obligaciones o prohibiciones especiales del trabajador.</p>
-            <p><span class="highlight">Artículo 58:</span> Establece la obligación de lealtad y fidelidad. La alteración de precios para favorecer a un tercero rompe el principio de buena fe contractual.</p>
+    <div class="grid">
+        <div class="card benefit">
+            <h3><i class="fas fa-shield-alt"></i> Beneficios para la Empresa</h3>
+            <ul>
+                <li><strong>Saneamiento Administrativo:</strong> Elimina focos de corrupción que afectan el margen de rentabilidad.</li>
+                <li><strong>Precedente de Disciplina:</strong> Envía un mensaje claro de "tolerancia cero" al resto del equipo comercial.</li>
+                <li><strong>Protección de Cartera:</strong> Asegura que las cuentas por pagar y recibir se basen en tarifas reales, no manipuladas.</li>
+                <li><strong>Seguridad Jurídica:</strong> Al aplicar el CST correctamente, la empresa se blinda ante futuras demandas por despido injustificado.</li>
+            </ul>
         </div>
-    </section>
 
-    <section>
-        <h2>2. Responsabilidad Penal e Informática</h2>
-        <p>Al involucrar sistemas de facturación, se aplican las siguientes normativas:</p>
-        <ul>
-            <li><strong>Ley 1273 de 2009:</strong> Delitos informáticos por modificación no autorizada de datos.</li>
-            <li><strong>Artículo 249 (Código Penal):</strong> Abuso de confianza por el uso indebido de funciones delegadas para causar perjuicio económico.</li>
-        </ul>
-    </section>
+        <div class="card perjudice">
+            <h3><i class="fas fa-exclamation-triangle"></i> Perjuicios por Omisión</h3>
+            <ul>
+                <li><strong>Pérdida de Margen:</strong> La venta con precios alterados reduce el EBITDA y la rotación de inventario real.</li>
+                <li><strong>Competencia Desleal Interna:</strong> El vendedor beneficiado afecta la moral y el rendimiento de otros vendedores honestos.</li>
+                <li><strong>Riesgo de Defraudación:</strong> Si no se corta el acceso al sistema, la alteración de datos puede escalar a robo de información.</li>
+                <li><strong>Sanciones de Ley:</strong> Mantener personal en colusión puede hacer a la empresa responsable solidaria en delitos financieros.</li>
+            </ul>
+        </div>
+    </div>
 
-    <section>
-        <h2>3. Procedimiento de Control (Vendedor)</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Acción</th>
-                    <th>Fundamento Legal</th>
-                    <th>Estado</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Auditoría de Ventas</td>
-                    <td>Control Administrativo</td>
-                    <td>En ejecución</td>
-                </tr>
-                <tr>
-                    <td>Diligencia de Descargos</td>
-                    <td>Derecho al Debido Proceso</td>
-                    <td>Pendiente</td>
-                </tr>
-                <tr>
-                    <td>Supervisión Directa</td>
-                    <td>Facultad Subordinación</td>
-                    <td>Activo</td>
-                </tr>
-            </tbody>
-        </table>
-    </section>
+    <h2>Marco Normativo Aplicado</h2>
+    <div class="legal-box">
+        <p><strong>Código Sustantivo del Trabajo - Art. 62:</strong> Terminación por justa causa ante la violación de la buena fe y lealtad obligatoria.</p>
+        <p><strong>Ley 1273 de 2009:</strong> Protección de la información y los datos. La alteración del software de facturación es un delito informático.</p>
+        <p><strong>Reglamento Interno:</strong> Se debe proceder con el seguimiento estricto de las <strong>tarifas vigentes</strong> para evitar descalces contables.</p>
+    </div>
 
-    <section>
-        <h2>4. Aplicación de Tarifas y Costos</h2>
-        <p>Se ordena la revisión inmediata de los movimientos contables bajo las <strong>tarifas pro</strong> vigentes para determinar el impacto real en el margen de utilidad y proceder con las acciones de cobro o reposición si fuera legalmente viable.</p>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 <strong>Vibras Positivas HM</strong>. Todos los derechos reservados.</p>
-        <p>Desarrollado por Asetec HM - Soluciones Tecnológicas y Jurídicas.</p>
-    </footer>
+    <h2>Plan de Acción Operativo</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Fase</th>
+                <th>Acción Inmediata</th>
+                <th>Responsable</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Auditoría</td>
+                <td>Revisión de logs de facturación y cambios de precios.</td>
+                <td>Sistemas / Gerencia</td>
+            </tr>
+            <tr>
+                <td>Jurídica</td>
+                <td>Notificación de desvinculación (Facturación) y citación a descargos (Ventas).</td>
+                <td>Recursos Humanos</td>
+            </tr>
+            <tr>
+                <td>Control</td>
+                <td>Bloqueo de permisos de edición de precios en el sistema.</td>
+                <td>VIBRAS POSITIVAS HM</td>
+            </tr>
+        </tbody>
+    </table>
 </div>
+
+<footer>
+    <img src="https://via.placeholder.com/150x50?text=VIBRAS+POSITIVAS+HM" alt="Logo" style="opacity: 0.5; margin-bottom: 10px;"><br>
+    © 2026 <strong>Vibras Positivas HM</strong>. Créditos de propiedad intelectual protegidos.<br>
+    Desarrollado para la gestión de soluciones empresariales por Asetec HM.
+</footer>
 
 </body>
 </html>
